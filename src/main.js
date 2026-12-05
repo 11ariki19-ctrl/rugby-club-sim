@@ -21,7 +21,8 @@ document.querySelector('#app').innerHTML = `
  <section class="panel"><div class="panel-heading"><h2>📜 建設記録</h2><small>王朝の歩み</small></div><div class="stats-row"><div class="stat-chip"><small>累計建設石材</small><strong id="total-built">0</strong></div><div class="stat-chip"><small>雇用人数</small><strong id="workforce">0</strong></div><div class="stat-chip"><small>タップ採取量</small><strong id="tap-power">1</strong></div><div class="stat-chip"><small>転生回数</small><strong id="prestige-count">0</strong></div></div><button class="prestige" id="prestige" disabled style="margin-top:10px">𓋹 新しい王朝を築く<small id="prestige-bonus">全生産量 +0% · ピラミッド15層完成で解放</small></button></section>
  <div class="bottom-note">自動セーブ対応 · オフライン収益 50%（最大8時間） · この端末に保存</div>
 </div><div class="toast"></div>`;
-\nconst SAVE_KEY='pyramid-builder-solo-v1';
+
+const SAVE_KEY='pyramid-builder-solo-v1';
 const WORKERS=[
  {id:'labor',name:'建設労働者',icon:'👷',desc:'粘土を採取し、建設現場へ石材を運ぶ',base:15,growth:1.16,rate:0.7},
  {id:'camel',name:'ラクダ運搬隊',icon:'🐪',desc:'遠方の採石場から資材を効率よく輸送',base:90,growth:1.17,rate:4},
